@@ -25,7 +25,4 @@ Thumbs.db
 # Generated model artifacts and processed data
 models/*.joblib
 models/*.pkl
-data/processed/*
-!data/processed/.gitkeep
-
-# Keep the small source CSVs tracked; never commit large, unrelated data dumps.
+models/*.json
