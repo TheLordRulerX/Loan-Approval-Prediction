@@ -1,7 +1,10 @@
-streamlit
-pandas
-numpy
-scikit-learn
-matplotlib
-seaborn
+ipykernel
 joblib
+matplotlib
+numpy
+notebook
+pandas
+scikit-learn
+seaborn
+streamlit
+python-docx
